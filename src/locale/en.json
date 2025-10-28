@@ -1,0 +1,629 @@
+{
+  "searchCourses": "Search courses...",
+  "signIn": "Sign In",
+  "signUp": "Sign Up",
+  "TND": "TND",
+  "footer": {
+    "aboutTitle": "About",
+    "webDev": "Web Development",
+    "dataScience": "Data Science",
+    "other": "Other",
+    "aboutUs": "About Us",
+    "whoWeAre": "Who We Are?",
+    "successStories": "Success Stories",
+    "helpCenter": "Help Center",
+    "neuroSupports": "Neuro Supports",
+    "contactTitle": "Contact",
+    "allCourses": "All Courses",
+    "digitalMarketing": "Digital Marketing",
+    "healthWellness": "Health & Wellness",
+    "newsletterTitle": "Stay Updated",
+    "newsletterDescription": "Get the latest lessons and offers from around the world",
+    "emailPlaceholder": "Your email",
+    "subscribe": "Subscribe",
+    "email": "contact@raedat.com",
+    "phone": "+216 70 123 456",
+    "address": "Tunis, Tunisia",
+    "rightsReserved": "© 2025 Raedat Tunisia for Equality. All rights reserved",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms of Use",
+    "accessibility": "Accessibility",
+    "madeWithLove": "Made with ❤️ for equality and education",
+    "description": "We promote equality and quality that supports personal growth"
+  },
+  "hero": {
+    "title": "Boost Your Learning Journey",
+    "subtitle": "Master the most in-demand skills through expert-led courses. Enhance your expertise, advance your career, and shape your future.",
+    "getStarted": "Get Started",
+    "watchDemo": "Watch Demo",
+    "learners": "Learners from all over the world",
+    "courses": "Courses available",
+    "partners": "Industry partners",
+    "rating": "Founder rating"
+  },
+  "catalog": {
+    "title": "Explore Our Course Catalog",
+    "subtitle": "Discover courses designed to advance your career and promote equality through education",
+    "filter": "Filter",
+    "trending": "Trending Courses",
+    "preview": "Preview Course",
+    "enrollNow": "Enroll Now",
+    "loadMore": "Load More Courses",
+
+    "all": "All",
+    "tech": "Technology",
+    "business": "Business",
+    "health": "Health",
+    "creativity": "Creativity",
+    "webDev": "Web Development",
+    "dataScience": "Data Science",
+    "popular": "Popular",
+    "course1": {
+      "title": "Full Web Development Program",
+      "instructor": "by Sarah Johnson",
+      "level": "Beginner - Intermediate",
+      "duration": "42h",
+      "badge": "Most Popular",
+      "description": "Learn web development basics and advanced skills from HTML, CSS to JavaScript and React through practical real-world projects.",
+      "certificate": "Industry-recognized certificate"
+    },
+    "course2": {
+      "title": "Web App Development with Node.js",
+      "instructor": "by Ahmed Ali",
+      "level": "Intermediate",
+      "duration": "35h",
+      "badge": "New",
+      "description": "Learn how to build web applications using Node.js, Express, and MongoDB, and create professional REST APIs.",
+      "certificate": "Industry-recognized certificate"
+    },
+    "course3": {
+      "title": "UI/UX Design",
+      "instructor": "by Laila Mohamed",
+      "level": "Beginner",
+      "duration": "28h",
+      "badge": "Featured",
+      "description": "Acquire UI/UX design skills using Photoshop, Illustrator, and Figma for professional design projects.",
+      "certificate": "Industry-recognized certificate"
+    }
+  },
+  "whyChooseUs": {
+    "title": "Why Choose Raedat Tunisienne for Equality?",
+    "subtitle": "We are committed to providing high-quality education that promotes equality and personal growth for every learner",
+    "features": {
+      "interactiveLearning": {
+        "title": "Interactive Learning",
+        "description": "Hands-on activities, quizzes, and rewards to keep you motivated"
+      },
+      "supportiveCommunity": {
+        "title": "Supportive Community",
+        "description": "Guidance and support from experts and fellow learners"
+      },
+      "certifiedExcellence": {
+        "title": "Certified Excellence",
+        "description": "Earn globally recognized certificates"
+      },
+      "flexibleSchedule": {
+        "title": "Flexible Schedule",
+        "description": "Learn at your own pace with 24/7 access to lessons"
+      },
+      "globalPerspective": {
+        "title": "Global Perspective",
+        "description": "Inclusive courses with diverse international practices"
+      },
+      "expertSupport": {
+        "title": "Expert Support",
+        "description": "Assistance available from instructors and live Q&A sections"
+      },
+      "richResources": {
+        "title": "Rich Resources",
+        "description": "Access lessons, additional resources, videos, templates, and tools"
+      },
+      "skillBasedLearning": {
+        "title": "Skill-Based Learning",
+        "description": "Focuses on practical skills that lead to real career growth"
+      },
+      "equalityFocus": {
+        "title": "Equality Focus",
+        "description": "We promote fair access to education and opportunities for all learners"
+      }
+    }
+  },
+  "stats": {
+    "title": "Join Over 500,000 Successful Learners",
+    "subtitle": "Our students have joined top companies and advanced their careers",
+    "founderRating": "Founder Rating",
+    "successRate": "Success Rate",
+    "freeCourses": "Free Courses",
+    "learners": "Learners"
+  },
+  "testimonials": {
+    "title": "What Our Learners Say",
+    "subtitle": "Real stories from learners who advanced their careers",
+    "role1": "Data Specialist at Google",
+    "role2": "Software Engineer at Microsoft",
+    "role3": "UI Designer at Meta",
+    "comment1": "I’m amazed at how Raedat Tunisia made learning programming truly accessible. I can study from anywhere in the world. Wonderful experience!",
+    "comment2": "This platform changed my life. The lessons are structured, and the instructors are incredibly supportive. Thank you for the inspiration!",
+    "comment3": "Thanks to Raedat, I developed my skills and landed my dream job in digital design."
+  },
+  "signup": {
+    "title": "Create Your Account and Start Learning",
+    "subtitle": "A simple system — enjoy yourself and earn recognized certificates",
+    "createAccount": "Create Account",
+    "signin": "Sign In",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "e.g., Mohamed Salah",
+    "email": "Email Address",
+    "emailPlaceholder": "e.g., Mohamedsalah@example.com",
+    "username": "Public Username",
+    "usernamePlaceholder": "e.g., Mohameds",
+    "password": "Password",
+    "passwordHint": "Must contain at least 8 characters",
+    "submit": "Create My Account",
+    "alreadyHaveAccount": "Already have an account?",
+    "loginHere": "Login here",
+    "welcomeTitle": "Welcome to Tunisian RAEDAT",
+    "welcomeSubtitle": "For Equality.",
+    "welcomeText": "Join thousands of learners around the world and start your learning journey today.",
+    "welcomebackdescription": "Continue your journey with Tunisian Raedat For Equality.",
+    "welcomeback": "Welcome back"
+  },
+  "signin": {
+    "title": "Sign In",
+    "subtitle": "Tunisian RAEDAT For Equality",
+    "signin": "Sign In",
+    "createAccount": "Create Account",
+    "email": "Email Address",
+    "emailPlaceholder": "e.g., Mohamedsalah@example.com",
+    "password": "Password",
+    "forgotPassword": "Forgot your password?",
+    "noAccount": "Don’t have an account?",
+    "signupHere": "Create one here",
+    "welcomeTitle": "Welcome to Tunisian RAEDAT",
+    "welcomeSubtitle": "For Equality.",
+    "welcomeText": "Join thousands of learners around the world and start your learning journey today.",
+    "errorTitle": "Login failed",
+    "errorMessage": "Invalid email or password. Please try again."
+  },
+  "course": {
+    "title": "Full Web Development Program",
+    "instructor": {
+      "rating": "instructor evaluation",
+      "studentsTrained": "{{count}} students trained",
+      "coursesTaught": "{{count}} courses",
+      "bio": "A tech expert with over 10 years of experience in technology. Previously worked as a senior engineer in major tech companies, now teaching and helping students achieve their career goals."
+    },
+    "tabs": {
+      "overview": "Overview",
+      "curriculum": "Curriculum",
+      "instructor": "Instructor"
+    },
+    "stats": {
+      "units": "12 Units",
+      "suitable": "Comprehensive",
+      "selfPaced": "Self-paced",
+      "certificate": "Certificate",
+      "industry": "Industry recognized",
+      "lifetimeAccess": "Lifetime Access",
+      "learnYourPace": "Learn at your own pace",
+      "downloadable": "Downloadable",
+      "offline": "Use offline",
+      "learners": "Learners"
+    },
+    "skills": {
+      "title": "Skills You Will Learn"
+    },
+    "description": {
+      "title": "Course Description"
+    },
+    "price": {
+      "enroll": "Enroll Now",
+      "addToWishlist": "Add to Wishlist",
+      "limitedTime": "Limited Time",
+      "moneyBack": "30-day Money-Back Guarantee"
+    },
+    "learners": "{{count}} learners",
+    "duration": "Duration",
+    "curriculum": {
+      "title": "Course Curriculum",
+      "details": "{{hours}} hours · {{units}}",
+      "viewLesson": "View Lesson",
+      "sections": {
+        "intro": {
+          "title": "Introduction & Basics",
+          "lessons": "{{count}} Lessons"
+        },
+        "fundamentals": {
+          "title": "Core Concepts & Theory",
+          "lessons": "{{count}} Lessons"
+        },
+        "practical": {
+          "title": "Practical Applications",
+          "lessons": "{{count}} Lessons"
+        },
+        "advanced": {
+          "title": "Advanced Techniques",
+          "lessons": "{{count}} Lessons"
+        }
+      }
+    }
+  },
+  "Training units": "Training units",
+  "discover": "Discover",
+  "Hours": "Hours",
+  "myspace": "My Space",
+  "header": {
+    "greeting": "Glad to see you again, Hossam!",
+    "subtitle": "Keep learning, you're on the right track!",
+    "activeCourses": "Active Courses",
+    "thisWeek": "This Week",
+    "averageProgress": "Average Progress"
+  },
+  "rightSidebar": {
+    "title": "Upcoming Tasks",
+    "tasks": {
+      "task1": {
+        "title": "Data Science Project",
+        "type": "Assignment",
+        "date": "October 5"
+      },
+      "task2": {
+        "title": "Design Portfolio",
+        "type": "Project",
+        "date": "October 8"
+      },
+      "task3": {
+        "title": "French Speaking Test",
+        "type": "Assignment",
+        "date": "October 12"
+      }
+    }
+  },
+  "streakCard": {
+    "title": "Learning Streak",
+    "daysLabel": "Consecutive Days",
+    "encouragement": "Keep it up, you're doing great!"
+  },
+  "quickActions": {
+    "title": "Quick Actions",
+    "browseCourses": "Browse Courses",
+    "joinStudyGroup": "Join Study Group",
+    "viewCertificates": "View Certificates"
+  },
+  "learningProgress": {
+    "title": "Continue Your Learning Journey",
+    "courses": {
+      "course1": {
+        "title": "UI/UX Design Fundamentals",
+        "instructor": "Laila Ben Ali",
+        "deadline": "Ends in: 1 week",
+        "progressText": "1/16 lessons",
+        "nextLesson": "Empathy Map",
+        "status": "Published",
+        "subtitle": "Updated 2 days ago"
+      },
+      "course2": {
+        "title": "UI/UX Design Fundamentals",
+        "instructor": "Laila Ben Ali",
+        "deadline": "Ends in: 1 week",
+        "progressText": "1/16 lessons",
+        "nextLesson": "Empathy Map",
+        "status": "Published",
+        "subtitle": "Updated 2 days ago"
+      },
+      "course3": {
+        "title": "Full-Stack JavaScript",
+        "instructor": "Laila Ben Ali",
+        "deadline": "Ends in: 1 week",
+        "progressText": "1/16 lessons",
+        "nextLesson": "Empathy Map",
+        "status": "Published",
+        "subtitle": "Updated 2 days ago"
+      }
+    }
+  },
+  "courseCard": {
+    "supervisedBy": "Instructor",
+    "progress": "Progress:",
+    "nextLesson": "Next lesson",
+    "continue": "Continue"
+  },
+  "achievements": {
+    "recentAchievements": "Recent Achievements",
+    "firstCourse": "First Completed Course",
+    "eightDayStreak": "8-Day Streak",
+    "topParticipant": "Top Participant",
+    "communityHelper": "Community Helper"
+  },
+  "instructorSpace": {
+    "title": "My Instructor Space",
+    "subtitle": "Enhance your courses and track your teaching success",
+    "libraryBtn": "New Library",
+    "createBtn": "Create New Course",
+    "continueLearning": "Continue Learning",
+    "analyticsComingSoon": "Analytics section coming soon...",
+    "studentsComingSoon": "Students section coming soon...",
+    "earningsComingSoon": "Earnings section coming soon..."
+  },
+  "instructorStats": {
+    "activeCourses": {
+      "title": "Active Courses",
+      "change": "1 in draft"
+    },
+    "averageRating": {
+      "title": "Average Rating"
+    },
+    "totalIncome": {
+      "title": "Total Income"
+    },
+    "totalStudents": {
+      "title": "Total Students"
+    },
+    "common": {
+      "lastMonth": "Since last month"
+    }
+  },
+  "instructorTabs": {
+    "courses": "My Courses",
+    "analytics": "Analytics",
+    "students": "Students",
+    "earnings": "Earnings"
+  },
+  "courses": {
+    "createNewCourse": "Create New Course",
+    "createNewCourseSub": "Start a new course",
+    "category": "Development",
+    "myCourses": "My Courses",
+    "showingCourses": "Showing {{count}} of {{count}} courses",
+    "searchPlaceholder": "Search courses...",
+    "students": "{{count}} students",
+    "noStudents": "No students yet",
+    "daysAgo": "{{count}} days ago",
+    "noImage": "No image available",
+    "categoryForum": "Forum",
+    "byAuthor": "By {{author}}",
+    "followCourse": "Follow the course",
+    "course1": {
+      "title": "UI/UX Design Fundamentals",
+      "instructor": "Laila Ben Ali",
+      "deadline": "Ends in: 1 week",
+      "progressText": "1/16 lessons",
+      "nextLesson": "Empathy Map",
+      "status": "Published",
+      "subtitle": "Updated 2 days ago"
+    },
+    "course2": {
+      "title": "UI/UX Design Fundamentals",
+      "instructor": "Laila Ben Ali",
+      "deadline": "Ends in: 1 week",
+      "progressText": "1/16 lessons",
+      "nextLesson": "Empathy Map",
+      "status": "Published",
+      "subtitle": "Updated 2 days ago"
+    },
+    "course3": {
+      "title": "Full-Stack JavaScript",
+      "instructor": "Laila Ben Ali",
+      "deadline": "Ends in: 1 week",
+      "progressText": "1/16 lessons",
+      "nextLesson": "Empathy Map",
+      "status": "Published",
+      "subtitle": "Updated 2 days ago"
+    },
+    "uxResearch": {
+      "title": "UX Research Course"
+    },
+    "fullStackJS": {
+      "title": "Full-Stack JavaScript"
+    }
+  },
+  "courseItem": {
+    "overview": "Overview",
+    "edit": "Edit",
+    "analytics": "Analytics",
+    "students": "Students",
+    "updatedRecently": "Updated recently",
+    "progress": "Course Progress"
+  },
+  "analyticsPlaceholders": {
+    "registrationTrends": "Registration Trends",
+    "registrationDescription": "Registration analytics will be available soon",
+    "revenueOverview": "Revenue Overview",
+    "revenueDescription": "Revenue analytics will be available soon"
+  },
+  "recentActivity": {
+    "title": "Recent Activity",
+    "registered": "Registered in {{course}}",
+    "completed": "Completed {{course}}",
+    "ratedCourse": "Rated {{rating}} for {{course}}",
+    "hoursAgo": "{{hours}} hours ago",
+    "daysAgo": "{{days}} day ago"
+  },
+  "earnings": {
+    "thisMonth": "This Month",
+    "thisMonthDetail": "+18% vs last month",
+    "totalEarnings": "Total Earnings",
+    "totalEarningsDetail": "Lifetime total earnings",
+    "pendingPayment": "Pending Payment",
+    "pendingPaymentDetail": "Available in 3 days",
+    "byCourse": "Earnings by Course",
+    "rating": "Rating",
+    "students": "students"
+  },
+  "filter": {
+    "allCategories": "All Categories",
+    "forums": "Forums",
+    "courses": "Courses",
+    "searchPlaceholder": "Search for courses..."
+  },
+  "myCourses": {
+    "title": "My Courses",
+    "subtitle": "Continue your learning journey"
+  },
+  "courseForm": {
+    "institutionName": "Institution Name",
+    "institutionNotice": "is part of the course link and cannot be changed. You can modify course details later in the advanced settings.",
+    "courseName": "Course Name",
+    "courseNamePlaceholder": "Example: The Complete UX Research Bootcamp",
+    "institution": "Institution",
+    "institutionPlaceholder": "Example: TunisianRaedatForEquality",
+    "courseCode": "Course Code",
+    "courseCodePlaceholder": "Example: LAF101",
+    "session": "Course Session",
+    "sessionPlaceholder": "Example: Automne2025",
+    "thumbnail": "Course Thumbnail",
+    "thumbnailHint": "Recommended: 1280x720px, JPG or PNG",
+    "cancel": "Cancel",
+    "createCourse": "Create Course",
+    "uploadThumbnail": "Upload course thumbnail",
+    "thumbnailFormat": "PNG or JPG, 1280x720",
+    "skillsLabel": "Skills students will acquire",
+    "skillsPlaceholder": "Example: Ideation, Wireframing",
+    "learningObjectives": "Learning objectives",
+    "learningObjectivesPlaceholder": "What will students learn by the end of this course?",
+    "title": "Course title *",
+    "titlePlaceholder": "Example: Complete UX Research Bootcamp",
+    "description": "Course description *",
+    "descriptionPlaceholder": "Describe what students will learn and produce.",
+    "category": "Category *",
+    "categoryPlaceholder": "Select a category",
+    "categories": {
+      "design": "Design",
+      "development": "Development",
+      "marketing": "Marketing"
+    },
+    "level": "Level *",
+    "levelPlaceholder": "Select a level",
+    "levels": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "series": "Course series *",
+    "seriesPlaceholder": "Example: UX Research",
+    "duration": "Course duration",
+    "durationPlaceholder": "Example: 8 hours, 12 weeks"
+  },
+  "tabs": {
+    "details": "Details",
+    "program": "Program",
+    "price": "Price",
+    "publish": "Publish"
+  },
+  "banner": {
+    "title": "Create your course",
+    "title2": "Create your library",
+    "subtitle": "Share your expertise with learners from around the world"
+  },
+  "courseProgram": {
+    "header": "Course Program",
+    "unitPlaceholder": "Unit title (e.g., Introduction to UX Design)",
+    "addUnit": "Add Unit"
+  },
+  "priceManager": {
+    "header": "Set Your Course Price",
+    "coursePrice": "Course Price (TND)",
+    "coursePricePlaceholder": "99",
+    "originalPrice": "Original Price (TND)",
+    "originalPricePlaceholder": "149",
+    "optionalNote": "Optional: Show price after discount",
+    "tipsHeader": "Tips for Pricing Your Course:",
+    "tip1": "Check similar courses in the same category.",
+    "tip2": "Consider your expertise and course depth.",
+    "tip3": "You can always adjust the price later.",
+    "tip4": "Higher prices often indicate higher value.",
+    "addUnit": "Add Unit",
+    "enterUnitTitle": "Please enter a unit title.",
+    "unitAdded": "Unit \"{{title}}\" successfully prepared for addition."
+  },
+  "libraryForm": {
+    "libraryName": "Library Name",
+    "libraryNamePlaceholder": "Example: Full Training Bootcamp",
+    "description": "Description",
+    "descriptionPlaceholder": "Explain the resources available in this library.",
+    "category": "Category",
+    "categoryPlaceholder": "Example: Technology, Design, Business",
+    "resourcesHeader": "Library Resources",
+    "addResource": "Add a New Resource",
+    "resourceTitle": "Resource Title",
+    "resourceTitlePlaceholder": "Example: UX Script File",
+    "resourceLink": "Link or File Path (Optional)",
+    "resourceLinkPlaceholder": "https://example.com/resource.pdf",
+    "addResourceButton": "Add Resource to Library",
+    "openLink": "Open Link",
+    "cancel": "Cancel",
+    "completeRequired": "Complete Required Fields"
+  },
+  "admin": {
+    "StudioReception": "Studio reception",
+    "StudioReceptionDescription": "Create and manage your courses and libraries for the Equality Initiative - Tunisian Raedat"
+  },
+  "students_label": "students",
+  "edit_content_button": "Edit Content",
+  "view_course_button": "View Course",
+  "status": {
+    "published": "Published",
+    "draft": "Draft",
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "dash": {
+    "courses": "Courses",
+    "libraries": "Libraries",
+    "oldlibraries": "Old Libraries",
+    "categories": "Categories",
+    "createNewCourse": "Create New Course",
+    "createNewCourseSubtitle": "Start by adding a new course to your platform",
+    "myCourses": "My Courses",
+    "showingCourses": "Showing {{count}} of {{total}} courses",
+    "searchPlaceholder": "Search for courses...",
+    "development": "Development"
+  },
+  "Minimize": "Minimize",
+  "library": {
+    "newlibrary": "Creating a new library",
+    "newlibrarydescription": "Create a collection of reusable content for your courses",
+    "emptyState": "There are currently no libraries. Create your first library above.",
+    "whatIsLibrary": "What is a library?",
+    "whatIsLibraryDescription": "Libraries are collections of content components (such as questions, videos, or texts) that can be shared and reused across multiple courses. Create once, use everywhere!",
+    "name": "Library Name",
+    "id": "Library ID",
+    "organization": "Organization",
+    "organizationHint": "The organization that owns this library",
+    "organizationPlaceholder": "e.g., TunisianRaedatForEquality",
+    "namePlaceholder": "e.g., Women Empowerment Resources",
+    "idPlaceholder": "e.g., empowerment-lib",
+    "create": "Create Library",
+    "cancel": "Cancel"
+  },
+  "common": {
+    "minimize": "Minimize",
+    "expand": "Expand"
+  },
+  "ai_name": "Raedat AI",
+  "ai_role": "Learning Assistant",
+  "welcome_message": "Hello! I'm Raedat, your learning assistant 🎓. I'm here to help you find the perfect course to achieve your goals.",
+  "quick_questions": "Quick Questions",
+  "q_beginner_courses": "What courses do you recommend for beginners?",
+  "q_duration": "How long does it take to complete a course?",
+  "q_certificates": "Do you provide certificates?",
+  "input_placeholder": "Ask your questions about courses...",
+  "chip_beginner": "Beginner Courses",
+  "chip_certificates": "Certificates",
+  "chip_duration": "Course Duration",
+  "ready_to_publish": "Ready to publish!",
+  "completion_message": "Your course is {{courseProgress}}% complete and ready for students.",
+  "summary_title": "Course Summary:",
+  "undefined": "Undefined",
+  "price": "0 DT",
+  "skills": "0 skills",
+  "units": "0 units",
+  "complete_for_publish": "Complete setup to publish (minimum {{minimumRequired}}%)",
+  "save_as_draft": "Save as Draft",
+  "label_title": "Title",
+  "label_category": "Category",
+  "label_level": "Level",
+  "label_price": "Price",
+  "label_skills": "Skills",
+  "label_units": "Units"
+}

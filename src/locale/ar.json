@@ -1,0 +1,643 @@
+{
+  "searchCourses": "ابحث عن الدورات...",
+  "signIn": "تسجيل الدخول",
+  "signUp": "إنشاء حساب",
+  "TND": "د.ت",
+  "footer": {
+    "aboutTitle": "قالت",
+    "webDev": "تطوير الويب",
+    "dataScience": "علوم البيانات",
+    "other": "أخرى",
+    "aboutUs": "معلومات عنا",
+    "whoWeAre": "من نحن؟",
+    "successStories": "شهادات نجاح",
+    "helpCenter": "مركز المساعدة",
+    "neuroSupports": "دعامات العصبية",
+    "contactTitle": "اتصل بنا",
+    "allCourses": "جميع الدورات",
+    "digitalMarketing": "التسويق الرقمي",
+    "healthWellness": "الصحة والرفاهية",
+    "newsletterTitle": "ابق على اطلاع العالم",
+    "newsletterDescription": "احصل على أحدث الدروس وعروض العالم",
+    "emailPlaceholder": "بريدك الإلكتروني",
+    "subscribe": "اشترك",
+    "email": "contact@raedat.com",
+    "phone": "+216 70 123 456",
+    "address": "تونس، تونس",
+    "rightsReserved": "© 2025 رائدات التونسية من أجل المساواة. جميع الحقوق محفوظة",
+    "privacyPolicy": "سياسة الخصوصية",
+    "termsOfUse": "شروط الاستخدام",
+    "accessibility": "إمكانية الوصول",
+    "madeWithLove": "صنع مع ❤️ من أجل المساواة والتعليم",
+    "description": "نعزز المساواة والجودة التي تدعم النمو الشخصي"
+  },
+  "hero": {
+    "title": "عزز رحلتك التعليمية",
+    "subtitle": "أتقن المهارات الأكثر طلبًا من خلال دورات يقودها خبراء. طوّر خبرتك، وارتقِ بمسارك المهني، وشكّل مستقبلك.",
+    "getStarted": "ابدأ الآن",
+    "watchDemo": "شاهد العرض",
+    "learners": "متعلمون من جميع أنحاء العالم",
+    "courses": "الدورات المتاحة",
+    "partners": "شركاء الصناعة",
+    "rating": "تقييم المؤسس"
+  },
+  "catalog": {
+    "title": "استكشف كتالوج الدورات لدينا",
+    "subtitle": "اكتشف دورات مصممة لتقدم مسيرتك المهنية وتعزز المساواة من خلال التعليم",
+    "filter": "تصفية",
+    "trending": "دورات شائعة",
+    "preview": "معاينة الدورة",
+    "enrollNow": "سجل الآن",
+    "loadMore": "تحميل المزيد من الدورات",
+
+    "all": "الكل",
+    "tech": "تكنولوجيا",
+    "business": "أعمال",
+    "health": "صحة",
+    "creativity": "إبداع",
+    "webDev": "تطوير الويب",
+    "dataScience": "علوم البيانات",
+    "popular": "شائعة",
+
+    "course1": {
+      "title": "برنامج متكامل في تطوير الويب",
+      "instructor": "بواسطة سارة جونسون",
+      "level": "مبتدئ - متوسط",
+      "duration": "42 ساعة",
+      "badge": "الأكثر شعبية",
+      "description": "تعلم أساسيات ومهارات تطوير الويب من HTML وCSS إلى JavaScript وReact من خلال مشاريع تطبيقية واقعية.",
+      "certificate": "شهادة معتمدة من الصناعة",
+      "status": "منشور",
+      "subtitle": "تم التحديث منذ يومين"
+    },
+    "course2": {
+      "title": "تطوير تطبيقات الويب مع Node.js",
+      "instructor": "بواسطة أحمد علي",
+      "level": "متوسط",
+      "duration": "35 ساعة",
+      "badge": "جديد",
+      "description": "تعلم كيفية بناء تطبيقات الويب باستخدام Node.js وExpress وMongoDB، وإنشاء REST APIs احترافية.",
+      "certificate": "شهادة معتمدة من الصناعة",
+      "status": "منشور",
+      "subtitle": "تم التحديث منذ يومين"
+    },
+    "course3": {
+      "title": "تصميم واجهات المستخدم وUX",
+      "instructor": "بواسطة ليلى محمد",
+      "level": "مبتدئ",
+      "duration": "28 ساعة",
+      "badge": "مفضل",
+      "description": "اكتسب مهارات تصميم واجهات المستخدم وتجربة المستخدم باستخدام Photoshop وIllustrator وFigma.",
+      "certificate": "شهادة معتمدة من الصناعة",
+      "status": "منشور",
+      "subtitle": "تم التحديث منذ يومين"
+    }
+  },
+  "whyChooseUs": {
+    "title": "لماذا تختار رائدات التونسية من أجل المساواة؟",
+    "subtitle": "نحن ملتزمون بتقديم تعليم عالي المستوى يعزز المساواة والنمو الشخصي لكل متعلم",
+    "features": {
+      "interactiveLearning": {
+        "title": "تعلم تفاعلي",
+        "description": "أنشطة عملية، اختبارات، ومكافآت لتحفيزك"
+      },
+      "supportiveCommunity": {
+        "title": "مجتمع داعم",
+        "description": "إرشاد ودعم من قبل خبراء ومتعلمين آخرين"
+      },
+      "certifiedExcellence": {
+        "title": "تميز معتمد",
+        "description": "احصل على شهادات معترف بها عالميًا"
+      },
+      "flexibleSchedule": {
+        "title": "مواعيد حرة",
+        "description": "تعلم بالسرعة التي تناسبك مع وصول على مدار الساعة طوال أيام الأسبوع إلى الدروس"
+      },
+      "globalPerspective": {
+        "title": "منظور عالمي",
+        "description": "دورات شاملة مع ممارسات عالمية ودولية متنوعة"
+      },
+      "expertSupport": {
+        "title": "دعم خبراء",
+        "description": "مساعدة متاحة عبر المعلمين وملحقات الأسئلة والأجوبة المباشرة"
+      },
+      "richResources": {
+        "title": "موارد غنية",
+        "description": "احصل على الوصول إلى الدروس والموارد الإضافية والفيديو والنماذج والأدوات"
+      },
+      "skillBasedLearning": {
+        "title": "تعلم قائم على المهارات",
+        "description": "يركز على المهارات العملية التي يمكن تطبيقها لتحقيق تقدم وظيفي حقيقي"
+      },
+      "equalityFocus": {
+        "title": "التركيز على المساواة",
+        "description": "نعزز الوصول العادل إلى التعليم والفرص لجميع المستخدمين"
+      }
+    }
+  },
+  "stats": {
+    "title": "انضم إلى أكثر من 500,000 متعلم ناجح",
+    "subtitle": "لقد التحق طلابنا بأفضل الشركات وطوروا مسيرتهم المهنية",
+    "founderRating": "تقييم مؤسسنا",
+    "successRate": "معدل النجاح",
+    "freeCourses": "دورات مجانية",
+    "learners": "متعلمين"
+  },
+  "testimonials": {
+    "title": "ماذا يقول متعلمونا",
+    "subtitle": "قصص حقيقية لمتعلمين حققوا نجاحاً في مسيرتهم المهنية",
+    "role1": "متخصص بيانات في شركة غوغل",
+    "role2": "مهندسة برمجيات في شركة مايكروسوفت",
+    "role3": "مصمم واجهات في شركة ميتا",
+    "comment1": "أنا مدهش كيف جعل برنامج التونسية من أجل المساواة تعلم البرمجة ممكناً للجميع. يمكنني الدراسة من أي مكان في العالم. تجربة رائعة!",
+    "comment2": "المنصة غيرت حياتي. الدروس منظمة، والمدربون متعاونون للغاية. شكراً على هذا البرنامج الملهم!",
+    "comment3": "بفضل Raedat تمكنت من تطوير مهاراتي والحصول على وظيفة أحلامي في التصميم الرقمي."
+  },
+  "signup": {
+    "title": "أنشئ حسابك وابدأ تعلمك",
+    "subtitle": "نظام بسيط، متع نفسك واحصل على شهادات معترف بها",
+    "createAccount": "إنشاء حساب",
+    "signin": "تسجيل الدخول",
+    "fullName": "الاسم الكامل",
+    "fullNamePlaceholder": "مثال: محمد صالح",
+    "email": "عنوان البريد الإلكتروني",
+    "emailPlaceholder": "مثال: Mohamedsalah@example.com",
+    "username": "اسم المستخدم العام",
+    "usernamePlaceholder": "مثال: Mohameds",
+    "password": "كلمة المرور",
+    "passwordHint": "يجب أن تحتوي على 8 أحرف على الأقل",
+    "submit": "إنشاء حسابي",
+    "welcomebackdescription": "تابع رحلتك مع Tunisian Raedat For Equality.",
+    "welcomeback": "مرحبًا بعودتك",
+    "alreadyHaveAccount": "هل لديك حساب بالفعل؟",
+    "loginHere": "قم بتسجيل الدخول هنا",
+    "welcomeTitle": "مرحباً بكم في Tunisian RAEDAT",
+    "welcomeSubtitle": "For Equality.",
+    "welcomeText": "انضم إلى آلاف المتعلمين حول العالم وابدأ رحلة تعلمك اليوم."
+  },
+  "signin": {
+    "title": "تسجيل الدخول",
+    "subtitle": "Tunisian RAEDAT For Equality",
+    "signin": "تسجيل الدخول",
+    "createAccount": "إنشاء حساب",
+    "email": "عنوان البريد الإلكتروني",
+    "emailPlaceholder": "مثال: Mohamedsalah@example.com",
+    "password": "كلمة المرور",
+    "forgotPassword": "هل نسيت كلمة المرور؟",
+    "noAccount": "ليس لديك حساباً؟",
+    "signupHere": "أنشئ حسابًا هنا",
+    "welcomeTitle": "مرحباً بكم في Tunisian RAEDAT",
+    "welcomeSubtitle": "For Equality.",
+    "welcomeText": "انضم إلى آلاف المتعلمين حول العالم وابدأ رحلة تعلمك اليوم.",
+    "errorTitle": "فشل تسجيل الدخول",
+    "errorMessage": "البريد الإلكتروني أو كلمة المرور غير صحيحة. حاول مرة أخرى."
+  },
+  "course": {
+    "title": "برنامج متكامل في تطوير الويب",
+    "instructor": {
+      "rating": "تقييم المدرّب",
+      "studentsTrained": "{{count}} طالب تم تدريبهم",
+      "coursesTaught": "{{count}} دورة",
+      "bio": "خبير في المجال التقني يتمتع بخبرة تزيد عن 10 سنوات في مجال التكنولوجيا. عمل سابقًا كمهندس أول في شركات تقنية كبرى، وهو الآن مُدرس للتعليم ومساعدة الطلاب على تحقيق أهدافهم المهنية."
+    },
+    "tabs": {
+      "overview": "نظرة عامة",
+      "curriculum": "المنهج الدراسي",
+      "instructor": "المدرس"
+    },
+    "stats": {
+      "units": "12 وحدة",
+      "suitable": "مناسب شامل",
+      "selfPaced": "المحتوى الذاتي",
+      "certificate": "شهادة",
+      "industry": "شهادة معتمدة يدفع في الصناعة",
+      "lifetimeAccess": "وصول مدى الحياة",
+      "learnYourPace": "تعلم بالوتيرة التي تناسبك",
+      "downloadable": "قابل للتحميل",
+      "offline": "استخدام المحتوى دون إنترنت",
+      "learners": "المتعلم لرى المحسوب"
+    },
+    "skills": {
+      "title": "المهارات التي ستتعلمها"
+    },
+    "description": {
+      "title": "وصف الدورة"
+    },
+    "price": {
+      "enroll": "سجل الآن",
+      "addToWishlist": "أضف إلى القائمة",
+      "limitedTime": "Limited Time",
+      "moneyBack": "ضمان استعادة الأموال خلال 30 يوماً"
+    },
+    "learners": "{{count}} متعلم",
+    "duration": "المدة",
+    "curriculum": {
+      "title": "منهج الدورة",
+      "details": "{{hours}} ساعة · {{units}}",
+      "viewLesson": "عرض الدرس",
+      "sections": {
+        "intro": {
+          "title": "المقدمة والأساسيات",
+          "lessons": "{{count}} دروس"
+        },
+        "fundamentals": {
+          "title": "المفاهيم الأساسية والنظرية",
+          "lessons": "{{count}} دروس"
+        },
+        "practical": {
+          "title": "التطبيقات العملية",
+          "lessons": "{{count}} دروس"
+        },
+        "advanced": {
+          "title": "التقنيات المتقدمة",
+          "lessons": "{{count}} دروس"
+        }
+      }
+    }
+  },
+  "Training units": "وحدات تدريبية",
+  "discover": "استكشف",
+  "myspace": "مساحتي",
+  "Hours": "ساعة",
+  "header": {
+    "greeting": "سعيد برؤيتك مجددًا، حسام!",
+    "subtitle": "واصل تعلمك، فأنت على الطريق الصحيح!",
+    "activeCourses": "الدورات النشطة",
+    "thisWeek": "هذا الأسبوع",
+    "averageProgress": "متوسط التقدم"
+  },
+  "rightSidebar": {
+    "title": "المهام القادمة",
+    "tasks": {
+      "task1": {
+        "title": "مشروع علوم البيانات",
+        "type": "واجب",
+        "date": "5 أكتوبر"
+      },
+      "task2": {
+        "title": "ملف التصميم (Portfolio)",
+        "type": "مشروع",
+        "date": "8 أكتوبر"
+      },
+      "task3": {
+        "title": "اختبار التحدث بالفرنسية",
+        "type": "واجب",
+        "date": "12 أكتوبر"
+      }
+    }
+  },
+  "streakCard": {
+    "title": "سلسلة التعلم",
+    "daysLabel": "أيام متتالية",
+    "encouragement": "استمر على هذا المنوال، أنت متألق!"
+  },
+  "quickActions": {
+    "title": "إجراءات سريعة",
+    "browseCourses": "تصفح الدورات",
+    "joinStudyGroup": "انضم إلى مجموعة الدراسة",
+    "viewCertificates": "عرض الشهادات"
+  },
+  "learningProgress": {
+    "title": "تابع رحلتك التعليمية",
+    "courses": {
+      "course1": {
+        "title": "أساسيات تصميم واجهة المستخدم وتجربة المستخدم (UI/UX)",
+        "instructor": "ليلى بن علي",
+        "deadline": "ينتهي: أسبوع واحد",
+        "progressText": "1/16 درس",
+        "nextLesson": "خريطة التعاطف",
+        "status": "منشور",
+        "subtitle": "تم التحديث منذ يومين"
+      },
+      "course2": {
+        "title": "أساسيات تصميم واجهة المستخدم وتجربة المستخدم (UI/UX)",
+        "instructor": "ليلى بن علي",
+        "deadline": "ينتهي: أسبوع واحد",
+        "progressText": "1/16 درس",
+        "nextLesson": "خريطة التعاطف",
+        "status": "منشور",
+        "subtitle": "تم التحديث منذ يومين"
+      },
+      "course3": {
+        "title": "أساسيات تصميم واجهة المستخدم وتجربة المستخدم (UI/UX)",
+        "instructor": "ليلى بن علي",
+        "deadline": "ينتهي: أسبوع واحد",
+        "progressText": "1/16 درس",
+        "nextLesson": "خريطة التعاطف",
+        "status": "منشور",
+        "subtitle": "تم التحديث منذ يومين"
+      }
+    }
+  },
+  "courseCard": {
+    "supervisedBy": "بإشراف",
+    "progress": "نسبة التقدم:",
+    "nextLesson": "الدرس التالي",
+    "continue": "متابعة"
+  },
+  "achievements": {
+    "recentAchievements": "الإنجازات الحديثة",
+    "firstCourse": "أول دورة مكتملة",
+    "eightDayStreak": "سلسلة 8 أيام",
+    "topParticipant": "أفضل مشارك",
+    "communityHelper": "مساعد المجتمع"
+  },
+  "instructorSpace": {
+    "title": "مساحتي الخاصة بي",
+    "subtitle": "عزز دوراتك وتابع نجاحك التعليمي",
+    "libraryBtn": "مكتبة جديدة",
+    "createBtn": "إنشاء دورة جديدة",
+    "continueLearning": "واصل تعلمك",
+    "analyticsComingSoon": "قسم التحليلات قريبًا...",
+    "studentsComingSoon": "قسم الطلاب قريبًا...",
+    "earningsComingSoon": "قسم الأرباح قريبًا..."
+  },
+  "instructorStats": {
+    "activeCourses": {
+      "title": "الدورات النشطة",
+      "change": "1 في المسودة"
+    },
+    "averageRating": {
+      "title": "التقييم المتوسط"
+    },
+    "totalIncome": {
+      "title": "إجمالي الدخل"
+    },
+    "totalStudents": {
+      "title": "العدد الإجمالي للطلاب"
+    },
+    "common": {
+      "lastMonth": "منذ الشهر الماضي"
+    }
+  },
+  "instructorTabs": {
+    "courses": "دوراتي",
+    "analytics": "التحليلات",
+    "students": "الطلاب",
+    "earnings": "الأرباح"
+  },
+  "courses": {
+    "createNewCourse": "إنشاء دورة جديدة",
+    "createNewCourseSub": "ابدأ دورة جديدة",
+    "category": "تطوير",
+    "myCourses": "دوراتي",
+    "showingCourses": "عرض {{count}} من {{count}} دورات",
+    "searchPlaceholder": "البحث عن الدورات...",
+    "students": "{{count}} طالباً",
+    "noStudents": "لم ينضم أي طالب بعد",
+    "daysAgo": "منذ {{count}} يوم",
+    "noImage": "بدون صورة",
+    "categoryForum": "منتدى",
+    "byAuthor": "بواسطة {{author}}",
+    "followCourse": "متابعة الدورة",
+    "uxResearch": {
+      "title": "دورة أبحاث تجربة المستخدم (UX Research)"
+    },
+    "fullStackJS": {
+      "title": "Full-Stack JavaScript"
+    },
+    "course1": {
+      "title": "أساسيات تصميم واجهة المستخدم وتجربة المستخدم (UI/UX)",
+      "instructor": "ليلى بن علي",
+      "deadline": "ينتهي: أسبوع واحد",
+      "progressText": "1/16 درس",
+      "nextLesson": "خريطة التعاطف",
+      "status": "منشور",
+      "subtitle": "تم التحديث منذ يومين"
+    },
+    "course2": {
+      "title": "أساسيات تصميم واجهة المستخدم وتجربة المستخدم (UI/UX)",
+      "instructor": "ليلى بن علي",
+      "deadline": "ينتهي: أسبوع واحد",
+      "progressText": "1/16 درس",
+      "nextLesson": "خريطة التعاطف",
+      "status": "منشور",
+      "subtitle": "تم التحديث منذ يومين"
+    },
+    "course3": {
+      "title": "أساسيات تصميم واجهة المستخدم وتجربة المستخدم (UI/UX)",
+      "instructor": "ليلى بن علي",
+      "deadline": "ينتهي: أسبوع واحد",
+      "progressText": "1/16 درس",
+      "nextLesson": "خريطة التعاطف",
+      "status": "منشور",
+      "subtitle": "تم التحديث منذ يومين"
+    }
+  },
+  "courseItem": {
+    "overview": "نظرة عامة",
+    "edit": "تعديل",
+    "analytics": "التحليلات",
+    "students": "طلاب",
+    "updatedRecently": "تم التحديث منذ يومين",
+    "progress": "تقدم الدورة"
+  },
+  "analyticsPlaceholders": {
+    "registrationTrends": "اتجاهات التسجيلات",
+    "registrationDescription": "تحليلات التسجيلات ستكون متاحة قريباً",
+    "revenueOverview": "نظرة عامة على الإيرادات",
+    "revenueDescription": "تحليلات الإيرادات ستكون متاحة قريباً"
+  },
+  "recentActivity": {
+    "title": "النشاط الأخير",
+    "registered": "تم التسجيل في {{course}}",
+    "completed": "أكمل {{course}}",
+    "ratedCourse": "ترك تقييماً من {{rating}} لـ {{course}}",
+    "hoursAgo": "منذ {{hours}} ساعات",
+    "daysAgo": "منذ {{days}} يوم"
+  },
+  "earnings": {
+    "thisMonth": "هذا الشهر",
+    "thisMonthDetail": "+18% مقارنة بالشهر الماضي",
+    "totalEarnings": "إجمالي الإيرادات",
+    "totalEarningsDetail": "إجمالي الإيرادات مدى الحياة",
+    "pendingPayment": "الدفعة المعلقة",
+    "pendingPaymentDetail": "متاح خلال 3 أيام",
+    "byCourse": "الإيرادات حسب الدورة",
+    "rating": "التقييم",
+    "students": "طالباً"
+  },
+  "currency": {
+    "TND": "د.ت"
+  },
+  "filter": {
+    "allCategories": "جميع الفئات",
+    "forums": "منتديات",
+    "courses": "دورات",
+    "searchPlaceholder": "البحث عن الدورات..."
+  },
+  "myCourses": {
+    "title": "دوراتي",
+    "subtitle": "واصل رحلتك التعليمية"
+  },
+  "Discover new courses": "اكتشف دورات جديدة",
+  "Expand your knowledge with new topics": "وسع معارفك بمواضيع جديدة",
+  "courseForm": {
+    "institutionName": "اسم المؤسسة",
+    "institutionNotice": "جزء من رابط الدورة ولا يمكن تغييره. يمكن تعديل معلومات الدورة لاحقًا في الإعدادات المتقدمة.",
+    "courseName": "اسم الدورة",
+    "courseNamePlaceholder": "مثال: المعسكر التدريبي الكامل لأبحاث تجربة المستخدم (UX)",
+    "institution": "المؤسسة",
+    "institutionPlaceholder": "مثال: TunisianRaedatForEquality",
+    "courseCode": "رقم الدورة",
+    "courseCodePlaceholder": "مثال: LAF101",
+    "session": "جلسة الدورة",
+    "sessionPlaceholder": "مثال: Automne2025",
+    "thumbnail": "صورة مصغّرة للدورة",
+    "thumbnailHint": "مقترح: 1280x720px، بصيغة JPG أو PNG",
+    "cancel": "إلغاء",
+    "createCourse": "إنشاء الدورة",
+    "uploadThumbnail": "تحميل الصورة المصغرة للدورة",
+    "thumbnailFormat": "PNG أو JPG، 1280x720",
+    "skillsLabel": "المهارات التي سيكتسبها الطالب",
+    "skillsPlaceholder": "مثال: توليد الأفكار، تصميم النماذج الأولية (Wireframing)",
+    "learningObjectives": "أهداف التعلم",
+    "learningObjectivesPlaceholder": "ماذا سيتعلم الطلاب في نهاية هذه الدورة؟",
+    "title": "عنوان الدورة *",
+    "titlePlaceholder": "مثال: المعسكر التدريبي الكامل في أبحاث تجربة المستخدم (UX)",
+    "description": "وصف الدورة *",
+    "descriptionPlaceholder": "صف ما سيتعلمه الطلاب وما سينتج من إنجازه.",
+    "category": "الفئة *",
+    "categoryPlaceholder": "اختر الفئة",
+    "categories": {
+      "design": "تصميم",
+      "development": "تطوير",
+      "marketing": "تسويق"
+    },
+    "level": "المستوى *",
+    "levelPlaceholder": "اختر المستوى",
+    "levels": {
+      "beginner": "مبتدئ",
+      "intermediate": "متوسط",
+      "advanced": "متقدم"
+    },
+    "series": "سلسلة الدورة *",
+    "seriesPlaceholder": "مثال: أبحاث تجربة المستخدم (UX Research)",
+    "duration": "مدة الدورة",
+    "durationPlaceholder": "مثال: 8 ساعات، 12 أسبوعاً"
+  },
+  "tabs": {
+    "details": "تفاصيل",
+    "program": "البرنامج",
+    "price": "السعر",
+    "publish": "النشر"
+  },
+  "banner": {
+    "title": "أنشئ دورتك",
+    "title2": "أنشئ مكتبتك",
+    "subtitle": "شارك خبرتك مع المتعلمين من جميع أنحاء العالم"
+  },
+  "courseProgram": {
+    "header": "برنامج الدورة",
+    "unitPlaceholder": "عنوان الوحدة (مثال: مقدمة في تصميم تجربة المستخدم UX)",
+    "addUnit": "أضف وحدة"
+  },
+  "priceManager": {
+    "header": "تحديد سعر دورتك",
+    "coursePrice": "سعر الدورة (د.ت)",
+    "coursePricePlaceholder": "99",
+    "originalPrice": "السعر الأصلي (د.ت)",
+    "originalPricePlaceholder": "149",
+    "optionalNote": "اختياري: عرض السعر بعد التخفيض",
+    "tipsHeader": "نصائح لتحديد السعر:",
+    "tip1": "ابحث عن دورات مشابهة ضمن نفس الفئة.",
+    "tip2": "خذ في الاعتبار خبرتك وعمق محتوى الدورة.",
+    "tip3": "يمكنك دائمًا تعديل السعر لاحقًا.",
+    "tip4": "الأسعار الأعلى تشير غالبًا إلى قيمة أعلى.",
+    "addUnit": "أضف وحدة",
+    "enterUnitTitle": "الرجاء إدخال عنوان الوحدة.",
+    "unitAdded": "تم تجهيز الوحدة \"{{title}}\" للإضافة بنجاح."
+  },
+  "libraryForm": {
+    "libraryName": "اسم المكتبة",
+    "libraryNamePlaceholder": "مثال: معسكر تدريبي كامل",
+    "description": "الوصف",
+    "descriptionPlaceholder": "اشرح الموارد المتوفرة في هذه المكتبة.",
+    "category": "الفئة",
+    "categoryPlaceholder": "مثال: التكنولوجيا، التصميم، الأعمال",
+    "resourcesHeader": "موارد المكتبة",
+    "addResource": "إضافة مورد جديد",
+    "resourceTitle": "عنوان المورد",
+    "resourceTitlePlaceholder": "مثال: لجهاز سكربت",
+    "resourceLink": "الرابط أو مسار الملف (اختياري)",
+    "resourceLinkPlaceholder": "https://example.com/resource.pdf",
+    "addResourceButton": "إضافة المورد إلى المكتبة",
+    "openLink": "فتح الرابط",
+    "cancel": "إلغاء",
+    "completeRequired": "أكمل الحقول الإلزامية"
+  },
+  "admin": {
+    "StudioReception": "استقبال الاستوديو",
+    "StudioReceptionDescription": "أنشئ وأدر دوراتك ومكتباتك لمبادرة المساواة-Tunisian Raedat"
+  },
+  "students_label": "طالب",
+  "edit_content_button": "تعديل المحتوى",
+  "view_course_button": "عرض الدورة",
+  "status": {
+    "published": "منشور",
+    "draft": "مسودة",
+    "active": "نشط",
+    "inactive": "غير نشط"
+  },
+  "dash": {
+    "courses": "الدورات",
+    "libraries": "المكتبات",
+    "oldlibraries": "المكتبات القديمة",
+    "categories": "الفئات",
+    "createNewCourse": "إنشاء دورة جديدة",
+    "createNewCourseSubtitle": "ابدأ بإضافة دورة جديدة إلى منصتك",
+    "myCourses": "دوراتي",
+    "showingCourses": "عرض {{count}} من {{total}} دورات",
+    "searchPlaceholder": "البحث عن الدورات...",
+    "development": "تطوير"
+  },
+  "Minimize": "تصغير",
+  "library": {
+    "newlibrary": "إنشاء مكتبة جديدة",
+    "newlibrarydescription": "أنشئ مجموعة من المحتوى القابل لإعادة الاستخدام لدوراتك التدريبية",
+    "emptyState": "لا توجد مكتبات حاليًا. قم بإنشاء أول مكتبة لك أعلاه.",
+    "whatIsLibrary": "ما هي المكتبة؟",
+    "whatIsLibraryDescription": "المكتبات هي مجموعات من مكونات المحتوى (مثل الأسئلة، الفيديوهات، أو النصوص) التي يمكن مشاركتها وإعادة استخدامها في عدة دورات. أنشئ مرة واحدة، واستخدمها في كل مكان!",
+    "name": "اسم المكتبة",
+    "id": "معرف المكتبة",
+    "organization": "المؤسسة",
+    "organizationHint": "المؤسسة المالكة لهذه المكتبة",
+    "organizationPlaceholder": "مثال: TunisianRaedatForEquality",
+    "idPlaceholder": "مثال: autonomisation-bib",
+    "namePlaceholder": "مثال: موارد تمكين المرأة",
+    "create": "إنشاء المكتبة",
+    "cancel": "إلغاء"
+  },
+  "common": {
+    "minimize": "تصغير",
+    "expand": "توسيع"
+  },
+  "ai_name": "رائدت AI",
+  "ai_role": "مساعد التعلم",
+  "welcome_message": "مرحبًا! أنا رائدت، مساعد التعلم الخاص بك 🎓. أنا هنا لمساعدتك في العثور على الدورة المثالية لتحقيق أهدافك.",
+  "quick_questions": "أسئلة سريعة",
+  "q_beginner_courses": "ما هي الدورات التي توصي بها للمبتدئين؟",
+  "q_duration": "كم من الوقت يستغرق إنهاء دورة؟",
+  "q_certificates": "هل تقدمون شهادات؟",
+  "input_placeholder": "اطرح أسئلتك حول الدورات...",
+  "chip_beginner": "دورات للمبتدئين",
+  "chip_certificates": "شهادات",
+  "chip_duration": "مدة الدورة",
+  "ready_to_publish": "جاهز للنشر!",
+  "completion_message": "تم إكمال دورتك بنسبة {{courseProgress}}٪ وهي جاهزة للطلاب.",
+  "summary_title": "ملخص الدورة:",
+  "undefined": "غير محدد",
+  "price": "0 د",
+  "skills": "0 مهارة",
+  "units": "0 وحدة",
+  "complete_for_publish": "أكمل التعمير للنشر (الحد الأدنى {{minimumRequired}}٪)",
+  "save_as_draft": "حفظ كمسودة",
+  "label_title": "العنوان",
+  "label_category": "الفئة",
+  "label_level": "المستوى",
+  "label_price": "السعر",
+  "label_skills": "المهارات",
+  "label_units": "الوحدات",
+  "profile": "الملف الشخصي",
+  "logout": "تسجيل الخروج"
+}
